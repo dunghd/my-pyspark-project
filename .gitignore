@@ -1,0 +1,103 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+dist/
+.eggs/
+*.egg-info/
+.installed.cfg
+lib/
+lib64/
+*.egg
+
+# Poetry
+poetry.lock
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+.env
+
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Thumbnails
+._*
+
+# Files that might appear in the root of a volume
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+
+# npm
+node_modules/
+
+# Logs and databases
+*.log
+*.sql
+*.sqlite
+
+# Pytest cache
+.pytest_cache/
+
+# Poetry virtualenvs cached by Poetry (sometimes in home dir)
+/.cache/pypoetry/
+
+# PySpark / Spark runtime temp and logs
+spark-warehouse/
+logs/
+*.pid
+/tmp/pyspark*.log
+
+# IntelliJ
+*.iml
+
+# OS generated files
+Thumbs.db
+
+# Editor swap files
+*~
+*.swp
+
+# Ignore local settings files
+.envrc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Coverage
+htmlcov/
+.coverage
+.coverage.*
+
+# Ignore compiled java/spark jars produced by local builds
+*.jar
+
+# Ignore Poetry virtualenv path file created by some tools
+.poetry/*
+
+# Keep README, pyproject, src, tests tracked
+!README.md
+!pyproject.toml
+!src/
+!tests/

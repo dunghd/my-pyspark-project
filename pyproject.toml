@@ -1,0 +1,21 @@
+[project]
+name = "my-pyspark-project"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Dzun Ho",email = "dung.ho@wizeline.com"}
+]
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "pyspark (>=4.0.1,<5.0.0)"
+]
+
+[tool.poetry]
+packages = [{include = "my_pyspark_project", from = "src"}]
+scripts = {"my_pyspark_project" = "my_pyspark_project:main"}
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
